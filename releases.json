@@ -1,10 +1,10 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.18",
+    "version": "2.2.19",
     "label": "Rezic for Android",
-    "size": 187562436,
-    "sha256": "32B7EEE7820322DD1AA350385A43F3D23C3B5875DEB25E2672213408795E4A71",
+    "size": 187534433,
+    "sha256": "A1FD494F663F281A59C8EEA84373FF9E91B95AFD27CE85760635CC7D9753DDF6",
     "note": "universal APK, Android 8.0+"
   },
   "windows": {
