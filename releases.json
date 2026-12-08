@@ -10,10 +10,10 @@
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "label": "Rezic for Windows",
-    "size": 320128000,
-    "sha256": "21F5F87B68581AB16AE80B86385942CEB3C51295DF48911F252DE54C33A73901",
+    "size": 320132096,
+    "sha256": "52A9E44260CA21D7A1601DB4B346817C9A7B2F2BA1F8ABD911803B7F186A9E49",
     "note": "installer, includes Java"
   }
 }
