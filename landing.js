@@ -11,7 +11,7 @@
  *   2. update releases.json (version, size, sha256),
  *   3. push. Vercel redeploys automatically.
  *
- * The Buds Air 7 build is intentionally not listed here.
+ * Only the builds listed in releases.json are published on this page.
  */
 
 const REPO = 'rezulpersonal/rezic-site';

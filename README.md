@@ -4,8 +4,8 @@ Static site for <https://rezic.vercel.app> (or your own domain). It lists one
 Android APK and the Windows installer; the binaries themselves are GitHub
 Release assets, so this repository stays small.
 
-The **Realme Buds Air 7** build is deliberately not published here. It is a
-separate app package (`com.rezic.music.buds7`) and stays a private/local file.
+Only the builds listed in `releases.json` are published here; other local
+variants stay private.
 
 ## Layout
 
