@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezic — download</title>
+<meta name="description" content="Rezic is a private music player for YouTube Music, on Android and Windows.">
+<link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+<div class="bg"></div>
+
+<header class="hero">
+  <div class="logo">R</div>
+  <h1>Rezic</h1>
+  <p class="tag">Your music, on your terms. Android and Windows.</p>
+</header>
+
+<main>
+  <section class="platform" aria-labelledby="android-title">
+    <div class="plat-head">
+      <h2 id="android-title">Android</h2>
+      <span class="pill android">APK</span>
+    </div>
+    <p class="meta">
+      Sideloaded APK. Requires Android 8.0 or newer. Sign in with the Google
+      account that owns your YouTube Music library.
+    </p>
+    <div class="files" id="android-files">
+      <p class="muted">Loading…</p>
+    </div>
+    <details class="how">
+      <summary>How to install</summary>
+      <ol>
+        <li>Tap the APK to download it. It is a universal build and installs on any phone running Android 8.0 or newer.</li>
+        <li>When prompted, allow "Install unknown apps" for the browser or file manager you downloaded with.</li>
+        <li>Open Rezic and sign in.</li>
+      </ol>
+      <p class="meta">
+        Play Protect may warn about an app from outside the Play Store. That is
+        expected for a sideloaded build.
+      </p>
+    </details>
+  </section>
+
+  <section class="platform" aria-labelledby="windows-title">
+    <div class="plat-head">
+      <h2 id="windows-title">Windows</h2>
+      <span class="pill windows">x64</span>
+    </div>
+    <p class="meta">
+      Windows 10 or 11, 64-bit. The installer carries its own Java runtime;
+      nothing else needs to be installed.
+    </p>
+    <div class="files" id="windows-files">
+      <p class="muted">Loading…</p>
+    </div>
+    <details class="how">
+      <summary>About the installer</summary>
+      <p class="meta">
+        The installer adds a Start-menu entry and a desktop shortcut, and
+        upgrades in place. It installs per user, so it does not need an
+        administrator password.
+      </p>
+      <p class="meta">
+        The build is not code-signed, so Windows SmartScreen may ask you to
+        confirm. Choose "More info" then "Run anyway".
+      </p>
+    </details>
+  </section>
+
+  <section class="panel about">
+    <h2>What Rezic does with your data</h2>
+    <p>
+      Rezic is a local-first player. It does not run its own account system and
+      does not collect listening history anywhere but on your device.
+    </p>
+    <p>
+      It can send an anonymous heartbeat — a random install ID, the app version,
+      the OS version and whether the app is open — so the owner can see how many
+      installs are active. No account, no device identifiers, no notification or
+      listening content. On Android it is a switch in <em>Settings → Your data</em>;
+      on Windows it only happens if a stats address was configured.
+    </p>
+  </section>
+
+  <footer class="muted small">
+    Rezic · <span id="version">—</span> · <a href="https://github.com/rezulpersonal/rezic-site/releases">all releases</a>
+  </footer>
+</main>
+
+<script src="/landing.js"></script>
+</body>
+</html>
