@@ -1,11 +1,12 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.19",
+    "version": "2.2.20",
     "label": "Rezic for Android",
-    "size": 187534433,
-    "sha256": "A1FD494F663F281A59C8EEA84373FF9E91B95AFD27CE85760635CC7D9753DDF6",
-    "note": "universal APK, Android 8.0+"
+    "size": 187534429,
+    "sha256": "AC37E7AC6C659D46E10314B3B4C778FBDED1B6A7FE2DDD1ECC512E1F643591D2",
+    "note": "universal APK, Android 8.0+",
+    "notes": "Rezic now updates itself. On launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer - so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
