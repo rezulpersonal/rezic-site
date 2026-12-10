@@ -1,19 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.20",
+    "version": "2.2.21",
     "label": "Rezic for Android",
-    "size": 187534429,
-    "sha256": "AC37E7AC6C659D46E10314B3B4C778FBDED1B6A7FE2DDD1ECC512E1F643591D2",
+    "size": 187674796,
+    "sha256": "D21FA1953DB565E2CDB78F2A574EAA1F4577211CE3A8C12A7350B4C7778AC236",
     "note": "universal APK, Android 8.0+",
-    "notes": "Rezic now updates itself. On launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer - so an update installs over the existing app and keeps your data."
+    "notes": "Rezic 2.2.21 adds the on-device Rezic Assistant behind Settings → Rezic Assistant: play, pause, next, previous, volume, shuffle, repeat, what's playing and \"play my <name> playlist\", transcribed on your phone, never recorded, never uploaded. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "label": "Rezic for Windows",
-    "size": 320132096,
-    "sha256": "52A9E44260CA21D7A1601DB4B346817C9A7B2F2BA1F8ABD911803B7F186A9E49",
-    "note": "installer, includes Java"
+    "size": 355382784,
+    "sha256": "7D1FA538F16590B7AAB8E0FA8471C457E9B15D073E9D117320B398D15F6EAB59",
+    "note": "installer, includes Java",
+    "notes": "The same assistant on the desktop: Vosk speech recognition with a 40 MB English model downloaded once, FreeTTS replies built into the installer, and a configurable global shortcut (Ctrl+Alt+R by default). The installer upgrades in place."
   }
 }
