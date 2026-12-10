@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.21",
+    "version": "2.2.22",
     "label": "Rezic for Android",
-    "size": 187674796,
-    "sha256": "D21FA1953DB565E2CDB78F2A574EAA1F4577211CE3A8C12A7350B4C7778AC236",
+    "size": 187723948,
+    "sha256": "68457BD74342B608756456D4ADA4D8A806BE13C8D80D3413065B0D9096C9F455",
     "note": "universal APK, Android 8.0+",
-    "notes": "Rezic 2.2.21 adds the on-device Rezic Assistant behind Settings → Rezic Assistant: play, pause, next, previous, volume, shuffle, repeat, what's playing and \"play my <name> playlist\", transcribed on your phone, never recorded, never uploaded. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
+    "notes": "Rezic 2.2.22 adds the Rezic Assistant (on-device voice commands for play, pause, next, previous, volume, shuffle, repeat, what's playing and \"play my <name> playlist\") and an optional Stats sync link that shares only your listening seconds and play counts between your phone and the Windows app. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "label": "Rezic for Windows",
-    "size": 355382784,
-    "sha256": "7D1FA538F16590B7AAB8E0FA8471C457E9B15D073E9D117320B398D15F6EAB59",
+    "size": 355448320,
+    "sha256": "D9DA777FD7AAEDDD55A8C89584C842D8CF5A0CDBABC9B86D151E01D5B746CB41",
     "note": "installer, includes Java",
-    "notes": "The same assistant on the desktop: Vosk speech recognition with a 40 MB English model downloaded once, FreeTTS replies built into the installer, and a configurable global shortcut (Ctrl+Alt+R by default). The installer upgrades in place."
+    "notes": "The same assistant on the desktop (Vosk recognition with a one-time 40 MB model download, FreeTTS replies built in, configurable global shortcut) and the same Stats sync screen. The installer upgrades in place."
   }
 }
