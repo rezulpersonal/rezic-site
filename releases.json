@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.22",
+    "version": "2.2.23",
     "label": "Rezic for Android",
-    "size": 187723948,
-    "sha256": "68457BD74342B608756456D4ADA4D8A806BE13C8D80D3413065B0D9096C9F455",
+    "size": 187723952,
+    "sha256": "DD5F75A9FA665DDF12B69CB7C45DDA87335303C38ABBCC3E7BDA9349E12FC9CA",
     "note": "universal APK, Android 8.0+",
-    "notes": "Rezic 2.2.22 adds the Rezic Assistant (on-device voice commands for play, pause, next, previous, volume, shuffle, repeat, what's playing and \"play my <name> playlist\") and an optional Stats sync link that shares only your listening seconds and play counts between your phone and the Windows app. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
+    "notes": "Rezic 2.2.23 finishes the sign-in for you: after Google sign-in the YouTube Music session is picked up automatically instead of asking for a second tap on \"Use this profile\". The search field fills the bar while you type instead of sitting in a small pill in the middle, a fresh install opens in the liquid-glass look, and Home gains a \"Made for you\" album row built from the artists you have actually been playing. Artwork is now requested at full size even when the thumbnail URL is signed, so the player no longer stretches a 480px cover. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "label": "Rezic for Windows",
-    "size": 355448320,
-    "sha256": "D9DA777FD7AAEDDD55A8C89584C842D8CF5A0CDBABC9B86D151E01D5B746CB41",
+    "size": 355468800,
+    "sha256": "4B549B964CFD280993A9DCA87FAC76473007F7CD6301BA53752EAA3EA08F5CF3",
     "note": "installer, includes Java",
-    "notes": "The same assistant on the desktop (Vosk recognition with a one-time 40 MB model download, FreeTTS replies built in, configurable global shortcut) and the same Stats sync screen. The installer upgrades in place."
+    "notes": "Rezic 1.0.7 makes the volume slider the laptop's own output volume, so the hardware volume keys and the flyout meter move the app's meter with them (the app no longer scales samples behind a second gain). Home gains the same \"Made for you\" album row from your listening history, and artwork is fetched at full size even for signed thumbnail URLs. The installer upgrades in place."
   }
 }
