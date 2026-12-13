@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.24",
+    "version": "2.2.25",
     "label": "Rezic for Android",
-    "size": 187740336,
-    "sha256": "7DF545A32E1E013A60479634A81A3C78BD8F6FD4BBDF68FC908B5784BF52B43A",
-    "note": "universal APK, Android 8.0+",
-    "notes": "Rezic 2.2.24 lets the assistant play a song or an album by name, not just skip and pause: \"play Kesariya\", \"play song tum hi ho by arijit singh\", \"play album Aashiqui 2\", \"put on the album ...\". This works from the lock-screen assistant surface, the Quick Settings tile and the notification action, so the phone can stay in your pocket. The spoken reply names the track that was actually found, so a mis-hearing is audible instead of silently playing the wrong song. Playlist requests work as before; account, password and payment questions still need the phone unlocked. Google Assistant and Gemini can also browse and start Rezic playback through the system media browser. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
+    "size": 271156667,
+    "sha256": "E13D643F6BDDED46B244C2DE8C9D391F12914DC7B6EDD12C3DFA0CEA98CC0E5D",
+    "note": "universal APK, Android 8.0+ (larger: it now contains the offline voice model)",
+    "notes": "Rezic 2.2.25 really listens: say \"Hey Rezic\" or \"OK Rezic\" and it answers, with the screen off or the phone locked where Android permits. Both phrases run the same flow, and a command said in the same breath - \"Hey Rezic, next song\" - runs immediately without repeating the phrase. With the phone locked, playback commands (play/pause, next/previous, shuffle, repeat, volume, what is playing, play a song, album or playlist) work and are confirmed out loud; anything about your account, passwords, security or payments answers \"Please unlock your phone to continue\". The listening is entirely on the device: a bundled English model decodes the microphone in the app, no audio is uploaded and nothing is recorded or saved. A silent notification and Android's green microphone indicator are shown for exactly as long as the microphone is open; there are separate switches for Hey Rezic, OK Rezic, the activation tone and always listening, plus a status line that reports what the detector is actually doing rather than what the switch says. The microphone is released while Rezic answers and reopened afterwards. If Android's battery optimisation stops the service, the settings page offers a one-tap fix. The APK is about 84 MB larger than 2.2.24 because the 70 MB speech model now ships inside it, so wake detection also works offline on first launch. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "label": "Rezic for Windows",
-    "size": 355497472,
-    "sha256": "001680B99C48A9A6912FBCB96B8EFA98DAA154135ABEA0D8121BDC737A9211F2",
+    "size": 355526144,
+    "sha256": "E1A2D3CD098A500CBC1497A7D4FC713DDBCDAEC8072EF19DEFC667B04A4B81F4",
     "note": "installer, includes Java",
-    "notes": "Rezic 1.0.8 gives the assistant the same named playback as Android: \"play Kesariya\", \"play song ... by ...\", \"play album Aashiqui 2\", \"put on the album ...\", alongside playlists and the transport commands. The reply names the track that was found. The installer upgrades in place."
+    "notes": "Rezic 1.0.9 brings the same wake phrases to Windows: with the assistant enabled and the window minimised, \"Hey Rezic\" or \"OK Rezic\" opens it and takes a command - or runs one said in the same breath. The microphone is decoded in the app by the offline Vosk model and closes while Rezic answers, reopening afterwards; nothing is uploaded, nothing is recorded. Closing Rezic stops listening completely, and Alt+Tab, the global shortcut and normal window behaviour are untouched. Download the offline voice model once from Assistant settings (about 40 MB) before turning on \"Always listening\". The installer upgrades in place."
   }
 }
