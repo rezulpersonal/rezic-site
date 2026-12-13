@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.23",
+    "version": "2.2.24",
     "label": "Rezic for Android",
-    "size": 187723952,
-    "sha256": "DD5F75A9FA665DDF12B69CB7C45DDA87335303C38ABBCC3E7BDA9349E12FC9CA",
+    "size": 187740336,
+    "sha256": "7DF545A32E1E013A60479634A81A3C78BD8F6FD4BBDF68FC908B5784BF52B43A",
     "note": "universal APK, Android 8.0+",
-    "notes": "Rezic 2.2.23 finishes the sign-in for you: after Google sign-in the YouTube Music session is picked up automatically instead of asking for a second tap on \"Use this profile\". The search field fills the bar while you type instead of sitting in a small pill in the middle, a fresh install opens in the liquid-glass look, and Home gains a \"Made for you\" album row built from the artists you have actually been playing. Artwork is now requested at full size even when the thumbnail URL is signed, so the player no longer stretches a 480px cover. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
+    "notes": "Rezic 2.2.24 lets the assistant play a song or an album by name, not just skip and pause: \"play Kesariya\", \"play song tum hi ho by arijit singh\", \"play album Aashiqui 2\", \"put on the album ...\". This works from the lock-screen assistant surface, the Quick Settings tile and the notification action, so the phone can stay in your pocket. The spoken reply names the track that was actually found, so a mis-hearing is audible instead of silently playing the wrong song. Playlist requests work as before; account, password and payment questions still need the phone unlocked. Google Assistant and Gemini can also browse and start Rezic playback through the system media browser. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "label": "Rezic for Windows",
-    "size": 355468800,
-    "sha256": "4B549B964CFD280993A9DCA87FAC76473007F7CD6301BA53752EAA3EA08F5CF3",
+    "size": 355497472,
+    "sha256": "001680B99C48A9A6912FBCB96B8EFA98DAA154135ABEA0D8121BDC737A9211F2",
     "note": "installer, includes Java",
-    "notes": "Rezic 1.0.7 makes the volume slider the laptop's own output volume, so the hardware volume keys and the flyout meter move the app's meter with them (the app no longer scales samples behind a second gain). Home gains the same \"Made for you\" album row from your listening history, and artwork is fetched at full size even for signed thumbnail URLs. The installer upgrades in place."
+    "notes": "Rezic 1.0.8 gives the assistant the same named playback as Android: \"play Kesariya\", \"play song ... by ...\", \"play album Aashiqui 2\", \"put on the album ...\", alongside playlists and the transport commands. The reply names the track that was found. The installer upgrades in place."
   }
 }
