@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.25",
+    "version": "2.2.26",
     "label": "Rezic for Android",
-    "size": 271156667,
-    "sha256": "E13D643F6BDDED46B244C2DE8C9D391F12914DC7B6EDD12C3DFA0CEA98CC0E5D",
+    "size": 271154995,
+    "sha256": "F1FDEB52CA59267F16A9C7E384EE3FFFE7035C85433A38E343FB3A2E16470E97",
     "note": "universal APK, Android 8.0+ (larger: it now contains the offline voice model)",
-    "notes": "Rezic 2.2.25 really listens: say \"Hey Rezic\" or \"OK Rezic\" and it answers, with the screen off or the phone locked where Android permits. Both phrases run the same flow, and a command said in the same breath - \"Hey Rezic, next song\" - runs immediately without repeating the phrase. With the phone locked, playback commands (play/pause, next/previous, shuffle, repeat, volume, what is playing, play a song, album or playlist) work and are confirmed out loud; anything about your account, passwords, security or payments answers \"Please unlock your phone to continue\". The listening is entirely on the device: a bundled English model decodes the microphone in the app, no audio is uploaded and nothing is recorded or saved. A silent notification and Android's green microphone indicator are shown for exactly as long as the microphone is open; there are separate switches for Hey Rezic, OK Rezic, the activation tone and always listening, plus a status line that reports what the detector is actually doing rather than what the switch says. The microphone is released while Rezic answers and reopened afterwards. If Android's battery optimisation stops the service, the settings page offers a one-tap fix. The APK is about 84 MB larger than 2.2.24 because the 70 MB speech model now ships inside it, so wake detection also works offline on first launch. It updates itself: on launch and every 30 minutes it checks this page, shows the new version inside the app, downloads the APK and hands it to Android's installer, so an update installs over the existing app and keeps your data."
+    "notes": "Rezic 2.2.26 is the Replay update. The Replay section no longer carries the old BitChord name anywhere the app draws it: the poster wordmark, the story header and the credit line on a shared card all say Rezic, and a saved replay now lands in Pictures/Rezic as rezic-replay-*.png. Downloads moved to Music/Rezic, and anything already downloaded into Music/BitChord is still listed, still plays and is never fetched twice - the old folder is left exactly where it was. Replay also moves now: cards scale and brighten as they settle, a card ticks as it lands, holding the screen pauses the clock behind a Pause chip, tapping one of the progress segments jumps straight to that card, chart rows arrive one after another, and cards and buttons press in under the finger. The FLAC files this version writes carry Rezic as their vendor string and scrobbles report Rezic as the client. Still entirely on the device: the wake phrases, the listening and the counting."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "label": "Rezic for Windows",
-    "size": 355526144,
-    "sha256": "E1A2D3CD098A500CBC1497A7D4FC713DDBCDAEC8072EF19DEFC667B04A4B81F4",
+    "size": 355530240,
+    "sha256": "317914B2EA3C531C4DCEC20667F0CF61E710F4033BC209D1C892D607674457E2",
     "note": "installer, includes Java",
-    "notes": "Rezic 1.0.9 brings the same wake phrases to Windows: with the assistant enabled and the window minimised, \"Hey Rezic\" or \"OK Rezic\" opens it and takes a command - or runs one said in the same breath. The microphone is decoded in the app by the offline Vosk model and closes while Rezic answers, reopening afterwards; nothing is uploaded, nothing is recorded. Closing Rezic stops listening completely, and Alt+Tab, the global shortcut and normal window behaviour are untouched. Download the offline voice model once from Assistant settings (about 40 MB) before turning on \"Always listening\". The installer upgrades in place."
+    "notes": "Rezic 1.0.10 is the Replay update on Windows. The Replay page no longer carries the old BitChord name, and downloads now save to Music\\Rezic in your user folder - anything already in Music\\Auris or Music\\BitChord stays where it is and still plays, and a file already downloaded is not fetched again. The replay cards respond to the pointer: they give slightly and dim while held, and lift back when released. The FLAC files this version writes carry Rezic as their vendor string, and scrobbles report Rezic as the client. The wake phrases, the offline voice model, the tray behaviour and the global shortcut are unchanged, and the installer upgrades in place and keeps your library, settings and sign-in."
   }
 }
