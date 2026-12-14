@@ -1,20 +1,20 @@
 {
   "android": {
     "file": "Rezic-android.apk",
-    "version": "2.2.26",
+    "version": "2.2.27",
     "label": "Rezic for Android",
-    "size": 271154995,
-    "sha256": "F1FDEB52CA59267F16A9C7E384EE3FFFE7035C85433A38E343FB3A2E16470E97",
+    "size": 271171379,
+    "sha256": "A2C643732A58EF324531CD3A6FDBCF515BADB7BE852DA62AE82904D5481F4B5A",
     "note": "universal APK, Android 8.0+ (larger: it now contains the offline voice model)",
-    "notes": "Rezic 2.2.26 is the Replay update. The Replay section no longer carries the old BitChord name anywhere the app draws it: the poster wordmark, the story header and the credit line on a shared card all say Rezic, and a saved replay now lands in Pictures/Rezic as rezic-replay-*.png. Downloads moved to Music/Rezic, and anything already downloaded into Music/BitChord is still listed, still plays and is never fetched twice - the old folder is left exactly where it was. Replay also moves now: cards scale and brighten as they settle, a card ticks as it lands, holding the screen pauses the clock behind a Pause chip, tapping one of the progress segments jumps straight to that card, chart rows arrive one after another, and cards and buttons press in under the finger. The FLAC files this version writes carry Rezic as their vendor string and scrobbles report Rezic as the client. Still entirely on the device: the wake phrases, the listening and the counting."
+    "notes": "Rezic 2.2.27 is the assistant pass. The wake phrases now behave like a voice assistant rather than a talking app.\n\nSay \"Hey Rezic\" or \"OK Rezic\" and a short beep confirms it is listening - audible with the screen off and the ringer on silent - and the microphone opens straight away instead of waiting out a spoken greeting.\n\nIf it understands the request it just does it: play, pause, next, previous, louder, quieter, shuffle, repeat, and \"play a song, album or playlist\" all act silently, because the music starting is the answer. It only speaks when there is something to say: a question such as \"what's playing\", a refusal such as \"please unlock your phone to continue\", or a request it could not carry out, such as a song it could not find or a phrase it did not catch.\n\nThe moment the request is handled the microphone closes and the phone goes back to what it was doing - no follow-up window keeping the mic hot, and the assistant panel closes itself. Replies themselves are quicker: the voice engine is prepared while the command is being resolved, and the recogniser stops at a 700 ms pause instead of 1.2 seconds.\n\nThe listening itself is unchanged and still entirely on the device: the bundled English model decodes the microphone in the app, silence is never decoded, no audio is uploaded and nothing is recorded or saved. A silent notification and Android's green microphone indicator appear for exactly as long as the microphone is open."
   },
   "windows": {
     "file": "Rezic-windows-setup.exe",
-    "version": "1.0.10",
+    "version": "1.0.11",
     "label": "Rezic for Windows",
     "size": 355530240,
-    "sha256": "317914B2EA3C531C4DCEC20667F0CF61E710F4033BC209D1C892D607674457E2",
+    "sha256": "56B6927871311DD3946F33F11A881BC0A760469CB4ED9C824BC709A7131CE9B0",
     "note": "installer, includes Java",
-    "notes": "Rezic 1.0.10 is the Replay update on Windows. The Replay page no longer carries the old BitChord name, and downloads now save to Music\\Rezic in your user folder - anything already in Music\\Auris or Music\\BitChord stays where it is and still plays, and a file already downloaded is not fetched again. The replay cards respond to the pointer: they give slightly and dim while held, and lift back when released. The FLAC files this version writes carry Rezic as their vendor string, and scrobbles report Rezic as the client. The wake phrases, the offline voice model, the tray behaviour and the global shortcut are unchanged, and the installer upgrades in place and keeps your library, settings and sign-in."
+    "notes": "Rezic 1.0.11 is the assistant pass on Windows as well.\n\nSay \"Hey Rezic\" or \"OK Rezic\" and the short beep confirms it is listening, and the microphone opens immediately rather than after a spoken greeting. A request it understands is carried out silently - play, pause, next, previous, volume, shuffle, repeat, or a song, album or playlist by name - and it only speaks when something needs saying: an answer, a refusal, or a request it could not carry out (\"I couldn't find a song called ...\", \"I didn't catch that.\").\n\nThe turn ends when the task does: the microphone closes, the assistant goes back to the tray, and the wake phrase takes over - no follow-up window left open. Replies are quicker because the voice engine is prepared while the command is being resolved.\n\nEverything else is unchanged: the offline voice model, the tray behaviour, the global shortcut, and the installer upgrading in place while keeping your library, settings and sign-in."
   }
 }
